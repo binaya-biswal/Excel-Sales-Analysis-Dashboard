@@ -53,3 +53,28 @@ This project aims to develop an interactive Executive Summary & Profitability Da
 ## Dashboard 
 
 <img width="1309" height="606" alt="Excel_Sales_Dashboard" src="https://github.com/user-attachments/assets/a1154162-42d0-4887-a57c-7fcd1aa50fd2" />
+
+## Project Insights
+
+Generated total revenue of $645,223 with a gross profit margin of 45.94%.
+June recorded the highest monthly revenue of $69,504.
+
+United Kingdom was the top revenue-generating country ($74,427).
+
+Online Store contributed the highest revenue share (40.34%).
+
+Western Europe was the leading region (30.69%).
+
+Sold 6,698 units across 2,707 transactions.
+
+## Final Conclusion
+
+The project transformed raw sales data into meaningful business insights, helping analyze revenue, profitability, monthly trends, and regional performance.
+
+Transformed raw sales data into meaningful business insights using Excel formulas, PivotTables, Pivot Charts, and Slicers.
+
+Identified key revenue-generating countries, sales channels, and geographical regions.
+
+Analyzed monthly revenue trends, gross profit, and gross profit margin to understand business performance.
+
+Created an executive-level dashboard that presents important KPIs and sales insights in a single view.
