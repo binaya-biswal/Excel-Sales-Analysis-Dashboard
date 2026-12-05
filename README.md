@@ -29,3 +29,27 @@ This project aims to develop an interactive Executive Summary & Profitability Da
 -How does sales performance vary by product category, country, and region?
 
 ## Process
+
+-Reviewed the sales dataset and identified important columns for sales and profitability analysis.
+
+-Organized the dataset into an Excel Table named SalesDataTable.
+
+-Checked data types, date formats, numerical values, and financial columns for consistency.
+
+-Used Excel formulas to calculate Revenue, COGS, Gross Profit, and Gross Profit Margin.
+
+-Created calculated fields such as Year, Quarter, Month, and Month Number for time-based analysis.
+
+-Created 10 PivotTables to analyze KPIs, monthly revenue, country-wise sales, sales channel contribution, and regional performance.
+
+-Developed Pivot Charts, including Line Chart, Bar Chart, Pie Chart, Doughnut Chart, and Map Chart.
+
+-Designed an interactive dashboard with KPI cards to display key business metrics.
+
+-Added and connected Slicers for Product Category, Country, and Region to enable dynamic filtering.
+
+-Consolidated all visualizations into a single Executive Summary & Profitability Dashboard.
+
+## Dashboard 
+
+<img width="1309" height="606" alt="Excel_Sales_Dashboard" src="https://github.com/user-attachments/assets/a1154162-42d0-4887-a57c-7fcd1aa50fd2" />
