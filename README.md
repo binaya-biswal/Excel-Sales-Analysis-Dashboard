@@ -57,6 +57,7 @@ This project aims to develop an interactive Executive Summary & Profitability Da
 ## Project Insights
 
 Generated total revenue of $645,223 with a gross profit margin of 45.94%.
+
 June recorded the highest monthly revenue of $69,504.
 
 United Kingdom was the top revenue-generating country ($74,427).
