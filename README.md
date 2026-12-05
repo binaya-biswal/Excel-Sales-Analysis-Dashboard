@@ -25,6 +25,7 @@ This project aims to develop an interactive Executive Summary & Profitability Da
 -Which geographical region generates the highest revenue?
 
 -How is revenue distributed across different countries?
+
 -How does sales performance vary by product category, country, and region?
 
 ## Process
