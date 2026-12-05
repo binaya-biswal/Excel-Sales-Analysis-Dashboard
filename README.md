@@ -11,12 +11,19 @@ This project aims to develop an interactive Executive Summary & Profitability Da
 -What is the total gross profit earned by the business? 
 
 -What is the overall gross profit margin?
+
 -How many total units were sold and how many orders were recorded?
+
 -What is the total Cost of Goods Sold (COGS)?
+
 -How does monthly revenue and gross profit change throughout the year?
+
 -Which are the top 5 revenue-generating countries?
+
 -Which sales channel contributes the highest percentage of total revenue?
+
 -Which geographical region generates the highest revenue?
+
 -How is revenue distributed across different countries?
 -How does sales performance vary by product category, country, and region?
 
